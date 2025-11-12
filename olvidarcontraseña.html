@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olvidar contraseña</title>
+  <link rel="stylesheet" href="css/tipografia.css">
+  <link rel="stylesheet" href="css/login/movil/olvidarcontraseñamovil.css">
+  <link rel="stylesheet" href="css/login/olvidarcontraseña.css">
+</head>
+<body>
+  <div class="fondo">
+    <div class="card">
+      <img src="./public/LogoTic.png" alt="Logo" class="imagen" />
+      
+      <div class="linea">
+        <img src="./public/candado.png" alt="Candado" class="candado" />
+        <h2 class="titulo">Restablecimiento de contraseña</h2>
+      </div>
+
+      <label class="label">Número de identificación:</label>
+      <input type="text" class="input" placeholder="Ingrese su número" />
+
+      <button
+          class="boton"
+          onclick="window.location.href='enviarcorreo.html'"
+        >
+          Restablecer
+        </button>
+    </div>
+  </div>
+</body>
+</html>

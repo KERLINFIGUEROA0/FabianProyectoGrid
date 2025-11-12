@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Olvidar contraseña</title>
+    <link rel="stylesheet" href="css/login/enviarcorreo.css" />
+    <link rel="stylesheet" href="css/tipografia.css" />
+    <link rel="stylesheet" href="css/login/movil/enviarcorreomovil.css" />
+  </head>
+  <body>
+    <div class="fondo">
+      <div class="card">
+        <img src="./public/LogoTic.png" alt="Logo" class="imagen" />
+        <div class="linea">
+          <img src="./public/candado.png" alt="Candado" class="candado" />
+          <h2 class="titulo">Restablecimiento de contraseña</h2>
+        </div>
+        <p class="mensaje">
+          Se ha enviado un link para restablecer su nueva contraseña al correo
+          electrónico, por favor verifique el correo 
+          <span class="correo" onclick="window.location.href='cambiarcontraseña.html'">
+            admin@gmail.com
+          </span>
+          y dé clic en el enlace para cambiar su contraseña.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

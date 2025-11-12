@@ -1,0 +1,19 @@
+@media (max-width: 767px) {
+  .login {
+    width: 80%;
+    padding: 1.5rem;
+  }
+
+  .titulo {
+    font-size: 1.4rem;
+  }
+
+  .boton {
+    width: 80%;
+    font-size: 0.9rem;
+  }
+
+  .imagen {
+    width: 100px;
+  }
+}

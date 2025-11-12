@@ -1,0 +1,15 @@
+    @media (max-width: 767px) {
+      .card {
+        width: 90%;
+        padding: 1.5rem;
+      }
+      .titulo {
+        font-size: 1.1rem;
+      }
+      .imagen {
+        width: 90px;
+      }
+      .boton {
+        width: 100%;
+      }
+    }
